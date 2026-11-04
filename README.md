@@ -1,5 +1,5 @@
 <a href="https://github.com/MTtankkeo/MTtankkeo/blob/main/DETAILS.md">
-  <img width="3000" height="600" src="https://github.com/user-attachments/assets/0f1082eb-f367-4da1-98f2-73ebbe29c5e6" />
+  <img width="2170" height="434" alt="banner" src="https://github.com/user-attachments/assets/8bc54bb5-6337-4031-af14-8419a74bc8d6" />
 </a>
 
 ### Useable Frameworks
