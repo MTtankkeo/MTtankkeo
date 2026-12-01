@@ -1,7 +1,3 @@
-<a href="https://github.com/MTtankkeo/MTtankkeo/blob/main/DETAILS.md">
-  <img width="2170" height="434" alt="banner" src="https://github.com/user-attachments/assets/8bc54bb5-6337-4031-af14-8419a74bc8d6" />
-</a>
-
 ### Useable Frameworks
 <a href="https://flutter.dev/"><img alt="flutter" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/flutter.svg"></a>
 <a href="https://developer.android.com/compose"><img alt="jetpack_compose" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/jetpack_compose.svg"></a>
