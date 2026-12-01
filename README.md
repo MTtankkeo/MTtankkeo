@@ -1,6 +1,6 @@
 ### 📜 DECLARATION
 
-> _"I am a cutie. Therefore, everyone in the world is legally obligated to shower me with affection and adore me endlessly.<br>I am a 'muttimutti' a third gender meaning extremely cute, nya~"_
+> _“__I am a cutie.__ Therefore, everyone in the world is __legally obligated__ to shower me with affection and adore me endlessly.<br>I am a __'muttimutti'__, a third gender meaning __extremely cute__, nya~”_
 
 ### 🏗️ Frameworks
 <a href="https://flutter.dev/"><img alt="flutter" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/flutter.svg"></a>
