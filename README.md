@@ -1,3 +1,11 @@
+<picture>
+  <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.webp" type="image/webp">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.gif" alt="😺" width="64" height="64">
+</picture>
+
+> __DECLARATION__<br>
+> _"I am a cutie. Therefore, everyone in the world is legally obligated to shower me with affection and adore me endlessly.<br>I am a 'muttimutti' a third gender meaning extremely cute, nya~"_
+
 ### Useable Frameworks
 <a href="https://flutter.dev/"><img alt="flutter" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/flutter.svg"></a>
 <a href="https://developer.android.com/compose"><img alt="jetpack_compose" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/jetpack_compose.svg"></a>
