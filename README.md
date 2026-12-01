@@ -1,12 +1,8 @@
-<picture>
-  <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.webp" type="image/webp">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f63a/512.gif" alt="😺" width="64" height="64">
-</picture>
+### 📜 DECLARATION
 
-> __DECLARATION__<br>
 > _"I am a cutie. Therefore, everyone in the world is legally obligated to shower me with affection and adore me endlessly.<br>I am a 'muttimutti' a third gender meaning extremely cute, nya~"_
 
-### Useable Frameworks
+### 🏗️ Frameworks
 <a href="https://flutter.dev/"><img alt="flutter" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/flutter.svg"></a>
 <a href="https://developer.android.com/compose"><img alt="jetpack_compose" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/jetpack_compose.svg"></a>
 <a href="https://developer.apple.com/documentation/uikit"><img alt="ui_kit" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/ui_kit.svg"></a>
@@ -15,7 +11,7 @@
 <a href="https://svelte.dev/"><img alt="svelte" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/svelte.svg"></a>
 <a href="https://vuejs.org/"><img alt="vuejs" src="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/circle/vuejs.svg"></a>
 
-### Useable Languages & Tools
+### 🛠️ Languages & Tools
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/square/dark/java.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/MTtankkeo/github-profile-badges/raw/refs/heads/main/gen/square/light/java.svg">
